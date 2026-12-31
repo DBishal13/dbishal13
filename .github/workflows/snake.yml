@@ -1,0 +1,40 @@
+name: Generate snake animation
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#17302e&color_dots=#ebedf0,#a9cbd3,#5fa3b4,#e6a03c,#d9482f
+            dist/snake-dark.svg?color_snake=#ffd36b&color_dots=#161b22,#1d4d60,#2f8aa3,#ecbe54,#f0603f
+
+      - name: Check both were drawn
+        run: |
+          test -s dist/snake-light.svg
+          test -s dist/snake-dark.svg
+          for t in light dark; do grep -o ':root{[^}]*}' "dist/snake-$t.svg" | head -1; done
+
+      # Pull requests draw the snake but don't publish it.
+      - name: Publish to the output branch
+        if: github.ref == 'refs/heads/main'
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
