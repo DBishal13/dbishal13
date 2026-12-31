@@ -1,0 +1,65 @@
+name: Draw profile graphics
+
+# Redraws the terrain header, map legend and snake, and publishes them to the
+# `output` branch that README.md points at. Pull requests draw but don't publish.
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-graphics-${{ github.ref }}
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Draw terrain and legend
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: |
+          pip install -q -r scripts/requirements.txt
+          python scripts/terrain.py dist
+
+      - name: Draw snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#c4471f&color_dots=#e6dfcb,#8fb5ad,#4f8558,#c98f1f,#b83d24
+            dist/snake-dark.svg?color_snake=#ffd36b&color_dots=#1a302e,#2f5e5c,#74a57a,#e6b45a,#e2603f
+
+      - name: Check every graphic was drawn
+        run: |
+          for name in terrain legend snake; do
+            for theme in dark light; do
+              test -s "dist/$name-$theme.svg"
+              python -c "import sys, xml.dom.minidom as x; x.parse(sys.argv[1])" "dist/$name-$theme.svg"
+            done
+          done
+          for theme in dark light; do grep -o ':root{[^}]*}' "dist/snake-$theme.svg" | head -1; done
+          ls -l dist
+
+      - name: Publish to the output branch
+        if: github.ref == 'refs/heads/main'
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,100 +1,26 @@
-<picture>
-  <img alt="header" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Hi%20There,%20I'm%20Bishal%20%F0%9F%91%8B&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Geospatial%20Data%20Scientist%20%7C%20AI%20%7C%20Cloud&descAlignY=62&color=0:FF00FF,50:00F5FF,100:0D1117" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DBishal13/dbishal13/output/terrain-dark.svg"><img src="https://raw.githubusercontent.com/DBishal13/dbishal13/output/terrain-light.svg" width="100%" alt="Bishal Dhungana, GIS developer. A drone surveys terrain built from my last 12 months of GitHub contributions."></picture>
 
-<div align="center">
+I build GIS software for infrastructure: drone mapping, web maps, spatial databases, and the open-source tools that hold them together. I'm working toward infrastructure that can be inspected, maintained and tracked automatically.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&width=650&lines=Geospatial+Data+Scientist+%F0%9F%9B%B0;Building+Agentic+AI+Systems+%F0%9F%A4%96;LLM+Copilots+%26+Spatial+APIs+%E2%98%81%EF%B8%8F)](https://dbishal13.github.io)
+[Portfolio](https://dbishal13.github.io) · [LinkedIn](https://www.linkedin.com/in/dbishal) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=Lhv0gcEAAAAJ) · [ORCID](https://orcid.org/0000-0003-4514-9215) · [Email](mailto:beesal13dh@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-dbishal13.github.io-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dbishal13.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-@dbishal-FF00FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dbishal)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--4514--9215-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-4514-9215)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Lhv0gcEAAAAJ-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=Lhv0gcEAAAAJ)
-[![SciProfiles](https://img.shields.io/badge/SciProfiles-dhunganab-1E90FF?style=for-the-badge&logo=researchgate&logoColor=white)](https://sciprofiles.com/profile/dhunganab)
-[![Email](https://img.shields.io/badge/Email-beesal13dh@gmail.com-9D00FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beesal13dh@gmail.com)
+## Selected work
 
-![Profile Views](https://komarev.com/ghpvc/?username=DBishal13&color=ff00ff&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/DBishal13?label=FOLLOWERS&style=for-the-badge&color=00f5ff&logo=github&logoColor=white)
+<p align="center">
+<a href="https://github.com/DBishal13/surge-exposure"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/surge-exposure-dark.svg"><img src="assets/surge-exposure-light.svg" width="410" alt="SurgeExposure: which buildings get wet when the surge comes in"></picture></a>
+<a href="https://github.com/DBishal13/floodsite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/floodsite-dark.svg"><img src="assets/floodsite-light.svg" width="410" alt="FloodSite: lidar terrain and ponding for any Florida site, in the browser"></picture></a>
+<a href="https://github.com/DBishal13/geomlint"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/geomlint-dark.svg"><img src="assets/geomlint-light.svg" width="410" alt="geomlint: catches broken geometry in CI, before it breaks your map"></picture></a>
+<a href="https://github.com/DBishal13/Road-Centerline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/road-centerline-dark.svg"><img src="assets/road-centerline-light.svg" width="410" alt="Road-Centerline: road polygons in, clean centerlines out"></picture></a>
+<a href="https://github.com/DBishal13/hazard-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hazard-mcp-dark.svg"><img src="assets/hazard-mcp-light.svg" width="410" alt="HazardMCP: floods, quakes, fires and alerts from a single question"></picture></a>
+<a href="https://github.com/DBishal13/wildfire-copilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wildfire-copilot-dark.svg"><img src="assets/wildfire-copilot-light.svg" width="410" alt="WildfireCopilot: ask where a utility's wildfire risk is, in plain English"></picture></a>
+</p>
 
-</div>
+## Field to table
 
-## ⚡ About Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-to-table-dark.svg"><img src="assets/field-to-table-light.svg" width="100%" alt="Fly: drone, GNSS. Process: PDAL, Python. Map: ArcGIS, PostGIS. Ship: AWS, Docker."></picture>
 
-- 🛰️ **Geospatial Data Scientist** turning LiDAR, satellite, and hazard data into decision-ready intelligence
-- 🤖 Building **agentic AI systems** — LLM copilots and MCP servers over spatial & hazard APIs
-- ☁️ Designing **enterprise data platforms** on AWS — CDK, microservices, PostGIS at scale
-- 🧠 Deep in **computer vision & inference** — ONNX pipelines, PDAL, production-grade CV
-- 🌱 Currently shipping: agentic geospatial copilots and real-time hazard-exposure pipelines
+## Still commuting
 
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DBishal13/dbishal13/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/DBishal13/dbishal13/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contribution grid"></picture>
 
-```mermaid
-graph LR
-    A["🤖 ML & AI"] -->|inference| B["🛰️ Geospatial"]
-    B -->|data| C["☁️ Cloud"]
-    C -->|ops| A
-```
-
-</div>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![Languages](https://skillicons.dev/icons?i=python,typescript,r,bash&theme=dark)
-&nbsp;&nbsp;
-![ML/AI](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,fastapi&theme=dark)
-&nbsp;&nbsp;
-![Cloud/DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,linux&theme=dark)
-&nbsp;&nbsp;
-![Geo/Data](https://skillicons.dev/icons?i=postgres,react,git,vscode&theme=dark)
-
-</div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://streak-stats.demolab.com/?user=DBishal13&theme=radical&hide_border=true&background=0D1117&stroke=00F5FF&ring=FF00FF&fire=FF00FF&currStreakLabel=00F5FF&sideLabels=C9D1D9" />
-
-</div>
-
-<!--
-The main stats card, top-langs card, and trophy image (github-readme-stats.vercel.app
-and github-profile-trophy.vercel.app) are removed for now — both shared demo
-deployments are down (DEPLOYMENT_PAUSED / DEPLOYMENT_DISABLED as of 2026-08-24),
-which is an outage on the maintainers' free Vercel hosting, not specific to this
-profile. Re-add them if/when those come back, or switch to a self-hosted fork:
-https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own
--->
-
-## 🚀 Featured Projects
-
-_Auto-updated daily from my most recently active repos — see [update-projects.yml](.github/workflows/update-projects.yml)._
-
-<!-- FEATURED-PROJECTS:START -->
-| Project | Description |
-|---|---|
-| [**Thirty Maps · #30DayMapChallenge 2026**]() | One interactive map a day through November 2026, each on a different GIS domain and built only from open data: airborne lidar drawn as 10.6 million points, every Atlantic hurricane track since 1851,… |
-| [**SurgeExposure**](https://github.com/DBishal13/surge-exposure) | A cloud-native pipeline overlaying NOAA storm-surge and flood-inundation data against Overture Maps building footprints, scoring per-asset flood exposure across 8 coastal regions — with a map and API. |
-| [**fflood-nep**](https://github.com/DBishal13/fflood-nep) | A reproducible flood-response pipeline for Nepal's August 2026 Rasuwa/Bhote Koshi flash flood — runs Sentinel-1 SAR change detection for flood extent, scores building/road/facility exposure by munici… |
-| [**wildfire-copilot**](https://github.com/DBishal13/wildfire-copilot) | A LangGraph agent for utility wildfire risk — combines a trained XGBoost susceptibility model with live NASA/NWS hazard feeds and RAG over real wildfire-mitigation filings to answer plain-English ris… |
-| [**geomlint**](https://github.com/DBishal13/geomlint) | A CI-first data-quality linter for vector geospatial files — catches invalid geometry, CRS confusion, and topology errors that mainstream data-observability tools skip. No GDAL required; pip install… |
-| [**Geospatial Data Copilot**](https://github.com/DBishal13/geospatial-data-copilot) | Ask a plain-English question about San Francisco's utility infrastructure — a local LLM agent (LangGraph ReAct, Ollama) translates it to spatial SQL, runs it, and answers with a summary and interacti… |
-<!-- FEATURED-PROJECTS:END -->
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DBishal13/dbishal13/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DBishal13/dbishal13/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/DBishal13/dbishal13/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
-<picture>
-  <img alt="footer" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00F5FF,50:6A00FF,100:0D1117&animation=fadeIn" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DBishal13/dbishal13/output/legend-dark.svg"><img src="https://raw.githubusercontent.com/DBishal13/dbishal13/output/legend-light.svg" width="100%" alt="Map legend: scale bar, contributions per day and the date this page was last surveyed"></picture>
