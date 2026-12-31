@@ -1,13 +1,65 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/flyover-still.jpg">
-  <img src="assets/flyover.webp" width="100%" alt="Bishal Dhungana, GIS developer. A flyover of Autzen Stadium built from airborne lidar and an aerial photo, sweeping between the photo and the raw laser returns.">
+  <img alt="header" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Hi%20There,%20I'm%20Bishal%20%F0%9F%91%8B&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Geospatial%20Data%20Scientist%20%7C%20AI%20%7C%20Cloud&descAlignY=62&color=0:FF00FF,50:00F5FF,100:0D1117" />
 </picture>
 
-I build GIS software for infrastructure: drone mapping, web maps, spatial databases, and the open-source tools that hold them together. I'm working toward infrastructure that can be inspected, maintained and tracked automatically.
+<div align="center">
 
-[Portfolio](https://dbishal13.github.io) · [LinkedIn](https://www.linkedin.com/in/dbishal) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=Lhv0gcEAAAAJ) · [ORCID](https://orcid.org/0000-0003-4514-9215) · [Email](mailto:beesal13dh@gmail.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&width=650&lines=Geospatial+Data+Scientist+%F0%9F%9B%B0;Building+Agentic+AI+Systems+%F0%9F%A4%96;LLM+Copilots+%26+Spatial+APIs+%E2%98%81%EF%B8%8F)](https://dbishal13.github.io)
 
-## Selected work
+[![Portfolio](https://img.shields.io/badge/Portfolio-dbishal13.github.io-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dbishal13.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-@dbishal-FF00FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dbishal)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--4514--9215-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-4514-9215)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Lhv0gcEAAAAJ-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=Lhv0gcEAAAAJ)
+[![SciProfiles](https://img.shields.io/badge/SciProfiles-dhunganab-1E90FF?style=for-the-badge&logo=researchgate&logoColor=white)](https://sciprofiles.com/profile/dhunganab)
+[![Email](https://img.shields.io/badge/Email-beesal13dh@gmail.com-9D00FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beesal13dh@gmail.com)
+
+![Profile Views](https://komarev.com/ghpvc/?username=DBishal13&color=ff00ff&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/DBishal13?label=FOLLOWERS&style=for-the-badge&color=00f5ff&logo=github&logoColor=white)
+
+</div>
+
+## ⚡ About Me
+
+- 🛰️ **Geospatial Data Scientist** turning LiDAR, satellite, and hazard data into decision-ready intelligence
+- 🤖 Building **agentic AI systems** — LLM copilots and MCP servers over spatial & hazard APIs
+- ☁️ Designing **enterprise data platforms** on AWS — CDK, microservices, PostGIS at scale
+- 🧠 Deep in **computer vision & inference** — ONNX pipelines, PDAL, production-grade CV
+- 🌱 Currently shipping: agentic geospatial copilots and real-time hazard-exposure pipelines
+
+<div align="center">
+
+```mermaid
+graph LR
+    A["🤖 ML & AI"] -->|inference| B["🛰️ Geospatial"]
+    B -->|data| C["☁️ Cloud"]
+    C -->|ops| A
+```
+
+</div>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+![Languages](https://skillicons.dev/icons?i=python,typescript,r,bash&theme=dark)
+&nbsp;&nbsp;
+![ML/AI](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,fastapi&theme=dark)
+&nbsp;&nbsp;
+![Cloud/DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,linux&theme=dark)
+&nbsp;&nbsp;
+![Geo/Data](https://skillicons.dev/icons?i=postgres,react,git,vscode&theme=dark)
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://streak-stats.demolab.com/?user=DBishal13&theme=radical&hide_border=true&background=0D1117&stroke=00F5FF&ring=FF00FF&fire=FF00FF&currStreakLabel=00F5FF&sideLabels=C9D1D9" />
+
+</div>
+
+## 🚀 Featured Projects
 
 <table>
   <tr>
@@ -50,13 +102,20 @@ I build GIS software for infrastructure: drone mapping, web maps, spatial databa
 
 Also: [geomlint](https://github.com/DBishal13/geomlint), a linter that catches broken geometry in CI, and [HazardMCP](https://github.com/DBishal13/hazard-mcp), which gives AI agents live flood, quake, fire and weather data.
 
-**Tools I reach for:** ArcGIS Enterprise, PostGIS, QGIS, PDAL, Python, TypeScript, AWS, Docker
+## 🐍 Contribution Snake
 
-## Contributions
+<div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DBishal13/dbishal13/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/DBishal13/dbishal13/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contribution grid">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DBishal13/dbishal13/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DBishal13/dbishal13/output/snake-light.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/DBishal13/dbishal13/output/snake-light.svg" />
 </picture>
 
-<sub>Header: Autzen Stadium lidar, Watershed Sciences, Inc. (2010), PDAL sample data, CC BY 4.0, with the aerial photos distributed alongside it. Maps: USGS 3DEP and The National Map; NOAA; Overture Maps; © OpenStreetMap contributors, © CARTO; Esri, Maxar, Earthstar Geographics; Esri/Impact Observatory land cover; HURDAT2, Natural Earth.</sub>
+</div>
+
+<picture>
+  <img alt="footer" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00F5FF,50:6A00FF,100:0D1117&animation=fadeIn" />
+</picture>
+
+<sub>Map data: USGS 3DEP and The National Map; NOAA; Overture Maps; © OpenStreetMap contributors, © CARTO; Esri, Maxar, Earthstar Geographics; Esri/Impact Observatory land cover; HURDAT2, Natural Earth.</sub>
