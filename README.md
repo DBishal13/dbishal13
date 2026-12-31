@@ -64,36 +64,36 @@ graph LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/DBishal13/floodsite"><img src="assets/floodsite.jpg" alt="Lidar surface of downtown West Palm Beach with ponded water in blue"></a>
+      <a href="https://github.com/DBishal13/floodsite"><img src="assets/floodsite.webp" alt="3D terrain of downtown West Palm Beach with water rising in the low spots"></a>
       <b><a href="https://github.com/DBishal13/floodsite">FloodSite</a></b><br>
-      Lidar terrain and ponding for any Florida site, in the browser. Here, a 100-year storm over downtown West Palm Beach.
+      Lidar terrain and ponding for any Florida site, in the browser. Here, storm water filling the low spots of downtown West Palm Beach (heights stretched).
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/DBishal13/surge-exposure"><img src="assets/surge-exposure.jpg" alt="Storm-surge depth and building exposure on Clearwater Beach"></a>
+      <a href="https://github.com/DBishal13/surge-exposure"><img src="assets/surge-exposure.webp" alt="3D view of Clearwater Beach at dusk with storm-surge depth glowing on the ground"></a>
       <b><a href="https://github.com/DBishal13/surge-exposure">SurgeExposure</a></b><br>
-      Storm surge scored building by building across eight coastal areas. Here, Clearwater Beach.
+      Storm surge scored building by building across eight coastal areas. Here, modeled surge depth around Clearwater Beach.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://github.com/DBishal13/Road-Centerline"><img src="assets/road-centerline.jpg" alt="Extracted centerlines over a satellite image of a motorway interchange"></a>
+      <a href="https://github.com/DBishal13/Road-Centerline"><img src="assets/road-centerline.webp" alt="Glowing centerlines tracing a motorway interchange on satellite imagery"></a>
       <b><a href="https://github.com/DBishal13/Road-Centerline">Road-Centerline</a></b><br>
       Road polygons in, clean centerlines out. Here, a motorway interchange near Utrecht.
     </td>
     <td valign="top">
-      <a href="https://github.com/DBishal13/wildfire-copilot"><img src="assets/wildfire-copilot.jpg" alt="Wildfire susceptibility map of Northern California with a chat explaining one score"></a>
+      <a href="https://github.com/DBishal13/wildfire-copilot"><img src="assets/wildfire-copilot.webp" alt="3D map of wildfire risk by ZIP code in Northern California"></a>
       <b><a href="https://github.com/DBishal13/wildfire-copilot">WildfireCopilot</a></b><br>
-      Ask about utility wildfire risk in plain English, backed by a trained model and live hazard feeds.
+      Ask about utility wildfire risk in plain English. Here, the model's risk score for each Northern California ZIP code.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://github.com/DBishal13/3d-export"><img src="assets/land-cover-nepal.jpg" alt="Shaded-relief land cover map of Nepal"></a>
+      <a href="https://github.com/DBishal13/3d-export"><img src="assets/land-cover-nepal.webp" alt="Shaded-relief land cover map of Nepal"></a>
       <b><a href="https://github.com/DBishal13/3d-export">3D Land Cover</a></b><br>
       Sentinel-2 land cover draped over terrain, for any area you pick. Here, Nepal.
     </td>
     <td valign="top">
-      <a href="https://dbishal13.github.io"><img src="assets/atlantic-hurricanes.jpg" alt="Map of every Atlantic hurricane track from 1851 to 2025"></a>
+      <a href="https://dbishal13.github.io"><img src="assets/atlantic-hurricanes.webp" alt="Globe drawing every Atlantic hurricane track from 1851 to 2025"></a>
       <b><a href="https://dbishal13.github.io">Thirty Maps</a></b><br>
       My #30DayMapChallenge 2026. Here, every Atlantic hurricane on record since 1851.
     </td>
