@@ -1,43 +1,30 @@
-<picture>
-  <img alt="header" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Hi%20There,%20I'm%20Bishal%20%F0%9F%91%8B&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Geospatial%20Data%20Scientist%20%7C%20AI%20%7C%20Cloud&descAlignY=62&color=0:FF00FF,50:00F5FF,100:0D1117" />
-</picture>
+<a href="https://dbishal13.github.io"><img src="assets/banner.webp" width="100%" alt="Hi there, I'm Bishal. Geospatial Data Scientist. A slowly turning globe lit by 175 years of Atlantic storm tracks."></a>
 
-<div align="center">
+<p align="center">
+<a href="https://dbishal13.github.io"><img src="assets/link-portfolio.png" width="112" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/dbishal"><img src="assets/link-linkedin.png" width="112" alt="LinkedIn"></a>
+<a href="https://scholar.google.com/citations?hl=en&user=Lhv0gcEAAAAJ"><img src="assets/link-scholar.png" width="112" alt="Scholar"></a>
+<a href="https://orcid.org/0000-0003-4514-9215"><img src="assets/link-orcid.png" width="112" alt="ORCID"></a>
+<a href="https://sciprofiles.com/profile/dhunganab"><img src="assets/link-sciprofiles.png" width="112" alt="SciProfiles"></a>
+<a href="mailto:beesal13dh@gmail.com"><img src="assets/link-email.png" width="112" alt="Email"></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&width=650&lines=Geospatial+Data+Scientist+%F0%9F%9B%B0;Building+Agentic+AI+Systems+%F0%9F%A4%96;LLM+Copilots+%26+Spatial+APIs+%E2%98%81%EF%B8%8F)](https://dbishal13.github.io)
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=DBishal13&color=ff4fd0&style=flat-square&label=profile+views" alt="Profile views">
+<img src="https://img.shields.io/github/followers/DBishal13?label=followers&style=flat-square&color=28a8d8" alt="Followers">
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-dbishal13.github.io-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dbishal13.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-@dbishal-FF00FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dbishal)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--4514--9215-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-4514-9215)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Lhv0gcEAAAAJ-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=Lhv0gcEAAAAJ)
-[![SciProfiles](https://img.shields.io/badge/SciProfiles-dhunganab-1E90FF?style=for-the-badge&logo=researchgate&logoColor=white)](https://sciprofiles.com/profile/dhunganab)
-[![Email](https://img.shields.io/badge/Email-beesal13dh@gmail.com-9D00FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beesal13dh@gmail.com)
+## About me
 
-![Profile Views](https://komarev.com/ghpvc/?username=DBishal13&color=ff00ff&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/DBishal13?label=FOLLOWERS&style=for-the-badge&color=00f5ff&logo=github&logoColor=white)
+<img src="assets/icon-satellite.png" width="20" align="top" alt="">&nbsp; I turn <b>LiDAR, satellite and hazard data</b> into maps people can act on
 
-</div>
+<img src="assets/icon-waypoints.png" width="20" align="top" alt="">&nbsp; I build <b>agentic AI</b> that answers questions about real places
 
-## ⚡ About Me
+<img src="assets/icon-database.png" width="20" align="top" alt="">&nbsp; I run <b>data platforms on AWS</b> with PostGIS underneath
 
-- 🛰️ **Geospatial Data Scientist** turning LiDAR, satellite, and hazard data into decision-ready intelligence
-- 🤖 Building **agentic AI systems** — LLM copilots and MCP servers over spatial & hazard APIs
-- ☁️ Designing **enterprise data platforms** on AWS — CDK, microservices, PostGIS at scale
-- 🧠 Deep in **computer vision & inference** — ONNX pipelines, PDAL, production-grade CV
-- 🌱 Currently shipping: agentic geospatial copilots and real-time hazard-exposure pipelines
+<img src="assets/icon-scan-eye.png" width="20" align="top" alt="">&nbsp; I take <b>computer vision</b> models from notebook to production
 
-<div align="center">
-
-```mermaid
-graph LR
-    A["🤖 ML & AI"] -->|inference| B["🛰️ Geospatial"]
-    B -->|data| C["☁️ Cloud"]
-    C -->|ops| A
-```
-
-</div>
-
-## 🛠️ Tech Stack
+## Tech stack
 
 <div align="center">
 
@@ -51,7 +38,7 @@ graph LR
 
 </div>
 
-## 📊 GitHub Stats
+## GitHub stats
 
 <div align="center">
 
@@ -59,7 +46,7 @@ graph LR
 
 </div>
 
-## 🚀 Featured Projects
+## Featured projects
 
 <table>
   <tr>
@@ -102,7 +89,7 @@ graph LR
 
 Also: [geomlint](https://github.com/DBishal13/geomlint), a linter that catches broken geometry in CI, and [HazardMCP](https://github.com/DBishal13/hazard-mcp), which gives AI agents live flood, quake, fire and weather data.
 
-## 🐍 Contribution Snake
+## Contribution snake
 
 <div align="center">
 
