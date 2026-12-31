@@ -14,14 +14,17 @@
 <img src="https://img.shields.io/github/followers/DBishal13?label=followers&style=flat-square&color=28a8d8" alt="Followers">
 </p>
 
-## ⚡ About Me
+## About me
 
-- 🛰️ I turn **LiDAR, satellite and hazard data** into maps people can act on
-- 🤖 I build **agentic AI** that answers questions about real places
-- ☁️ I run **data platforms on AWS** with PostGIS underneath
-- 🧠 I take **computer vision** models from notebook to production
+<img src="assets/icon-satellite.png" width="20" align="top" alt="">&nbsp; I turn <b>LiDAR, satellite and hazard data</b> into maps people can act on
 
-## 🛠️ Tech Stack
+<img src="assets/icon-waypoints.png" width="20" align="top" alt="">&nbsp; I build <b>agentic AI</b> that answers questions about real places
+
+<img src="assets/icon-database.png" width="20" align="top" alt="">&nbsp; I run <b>data platforms on AWS</b> with PostGIS underneath
+
+<img src="assets/icon-scan-eye.png" width="20" align="top" alt="">&nbsp; I take <b>computer vision</b> models from notebook to production
+
+## Tech stack
 
 <div align="center">
 
@@ -35,7 +38,7 @@
 
 </div>
 
-## 📊 GitHub Stats
+## GitHub stats
 
 <div align="center">
 
@@ -43,7 +46,7 @@
 
 </div>
 
-## 🚀 Featured Projects
+## Featured projects
 
 <table>
   <tr>
@@ -86,7 +89,7 @@
 
 Also: [geomlint](https://github.com/DBishal13/geomlint), a linter that catches broken geometry in CI, and [HazardMCP](https://github.com/DBishal13/hazard-mcp), which gives AI agents live flood, quake, fire and weather data.
 
-## 🐍 Contribution Snake
+## Contribution snake
 
 <div align="center">
 
